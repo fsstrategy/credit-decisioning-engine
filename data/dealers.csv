@@ -1,0 +1,201 @@
+dealer_id,dealer_name,dealer_group,state,region,dealer_tier,max_markup_bps,active_since,ytd_volume,ytd_first_payment_default_rate
+DLR-0001,Classic Car Center,Hendrick Automotive,IL,Southeast,Probation,100,2017-10-01,2078,0.0572
+DLR-0002,Crown Motor Group,Lithia Motors,FL,West,Preferred,250,2020-02-01,1904,0.0247
+DLR-0003,Elite Car Center,Bill Luke Dealerships,TN,Northeast,Standard,200,2022-10-01,500,0.0031
+DLR-0004,Diamond Auto Sales,Independent,GA,Midwest,Preferred,250,2006-02-01,1781,0.0599
+DLR-0005,Classic Motor Cars,Asbury Automotive,AL,Northeast,Preferred,250,2013-11-01,1935,0.0188
+DLR-0006,Emerald Car Center,Holman Enterprises,AL,Pacific Northwest,Preferred,250,2010-01-01,1756,0.0453
+DLR-0007,Sterling Motor Cars,Larry H. Miller,MS,Southwest,Preferred,250,2010-11-01,754,0.0074
+DLR-0008,Eagle Automotive,Sonic Automotive,MT,Southeast,Standard,200,2020-09-01,632,0.0404
+DLR-0009,Golden Motors,Independent,IA,West,Standard,200,2009-10-01,961,0.0236
+DLR-0010,Flagship Auto Sales,Sewell Automotive,DE,Midwest,Preferred,250,2022-01-01,817,0.0407
+DLR-0011,Horizon Motor Group,Lithia Motors,NE,Northeast,Preferred,250,2011-12-01,364,0.0565
+DLR-0012,Atlantic Auto Mall,Independent,MD,West,Standard,200,2011-12-01,1651,0.0297
+DLR-0013,Metro Auto Sales,Lithia Motors,IA,Southeast,Standard,200,2022-06-01,585,0.058
+DLR-0014,Diamond Auto Group,Larry H. Miller,CO,Midwest,Probation,100,2008-08-01,1646,0.044
+DLR-0015,Pinnacle Automotive,AutoNation,NE,West,Standard,200,2016-12-01,282,0.0132
+DLR-0016,Metro Motor Group,Group 1 Automotive,IN,Southwest,Preferred,250,2014-08-01,2172,0.0631
+DLR-0017,Prestige Dealership,Lithia Motors,WI,Midwest,Standard,200,2023-11-01,1543,0.0367
+DLR-0018,Horizon Dealership,Independent,UT,Pacific Northwest,Preferred,250,2014-12-01,1824,0.0228
+DLR-0019,Superior Automotive,Lithia Motors,WI,Midwest,Preferred,250,2009-02-01,640,0.0187
+DLR-0020,Golden Automotive,Sonic Automotive,NH,Southeast,Standard,200,2022-07-01,184,0.005
+DLR-0021,Metro Auto Sales,AutoNation,CA,Southwest,Standard,200,2012-10-01,1747,0.0058
+DLR-0022,Valley Motor Cars,Independent,KY,Midwest,Standard,200,2006-01-01,286,0.0657
+DLR-0023,Sterling Auto Mall,Penske Automotive,RI,Southwest,Probation,100,2020-10-01,1293,0.0594
+DLR-0024,Metro Auto Mall,Hendrick Automotive,UT,Southwest,Preferred,250,2017-07-01,204,0.0169
+DLR-0025,Royal Motors,AutoNation,WV,Midwest,Preferred,250,2012-03-01,263,0.0624
+DLR-0026,Victory Auto Group,Park Place,RI,Northeast,Standard,200,2013-08-01,1252,0.0632
+DLR-0027,Sterling Vehicle Group,JM Family,ID,Pacific Northwest,Preferred,250,2012-11-01,2253,0.0529
+DLR-0028,Horizon Auto Group,Independent,WI,West,Preferred,250,2021-05-01,618,0.0709
+DLR-0029,Atlantic Motor Cars,Potamkin Companies,CA,West,Standard,200,2007-09-01,2167,0.0212
+DLR-0030,Premier Dealership,Independent,OK,Northeast,Preferred,250,2017-06-01,545,0.022
+DLR-0031,Flagship Auto Group,AutoNation,NJ,Northeast,Preferred,250,2018-11-01,457,0.0416
+DLR-0032,Flagship Motor Group,Group 1 Automotive,CO,Southeast,Preferred,250,2007-11-01,302,0.0655
+DLR-0033,Elite Car Center,Bill Luke Dealerships,MD,Pacific Northwest,Preferred,250,2005-01-01,352,0.0188
+DLR-0034,Flagship Motors,Lithia Motors,NM,Midwest,Standard,200,2017-07-01,1951,0.0098
+DLR-0035,National Auto Mall,Bill Luke Dealerships,TN,Midwest,Preferred,250,2023-06-01,223,0.008
+DLR-0036,Premier Auto Mall,Penske Automotive,KY,West,Preferred,250,2012-11-01,1409,0.0624
+DLR-0037,Elite Motor Cars,Independent,PA,Southeast,Preferred,250,2020-10-01,1440,0.07
+DLR-0038,Royal Motor Cars,Independent,OH,Southwest,Preferred,250,2015-09-01,2294,0.0077
+DLR-0039,Landmark Auto Group,JM Family,OR,Southwest,Preferred,250,2013-09-01,932,0.0373
+DLR-0040,Diamond Auto Mall,AutoNation,MO,Southwest,Standard,200,2010-05-01,2345,0.0161
+DLR-0041,Superior Auto Mall,Independent,HI,Southeast,Probation,100,2012-01-01,567,0.0603
+DLR-0042,Flagship Auto Sales,Penske Automotive,CA,Southeast,Preferred,250,2017-01-01,615,0.0359
+DLR-0043,Metro Motors,Holman Enterprises,NE,Midwest,Standard,200,2009-08-01,1640,0.0038
+DLR-0044,Classic Car Center,Sewell Automotive,IL,Pacific Northwest,Standard,200,2011-03-01,2158,0.0492
+DLR-0045,Eagle Automotive,Potamkin Companies,CO,Southwest,Preferred,250,2017-03-01,2387,0.0603
+DLR-0046,Classic Motor Group,Group 1 Automotive,NC,Southeast,Preferred,250,2020-06-01,751,0.0442
+DLR-0047,Diamond Dealership,Potamkin Companies,NV,Southeast,Probation,100,2015-05-01,1292,0.053
+DLR-0048,Diamond Auto Mall,Independent,MA,Midwest,Preferred,250,2008-07-01,1560,0.0095
+DLR-0049,Alliance Auto Group,Potamkin Companies,CA,Midwest,Preferred,250,2020-09-01,374,0.0027
+DLR-0050,Crown Motor Group,Bill Luke Dealerships,NY,Midwest,Preferred,250,2015-02-01,1680,0.0065
+DLR-0051,Prestige Motor Group,Lithia Motors,CA,West,Preferred,250,2022-06-01,1670,0.0712
+DLR-0052,Heritage Car Center,Ed Morse Automotive,FL,Northeast,Standard,200,2006-04-01,1886,0.0557
+DLR-0053,Liberty Automotive,Ed Morse Automotive,MS,Midwest,Preferred,250,2021-08-01,1920,0.0297
+DLR-0054,Heritage Vehicle Group,Sewell Automotive,IN,West,Preferred,250,2005-09-01,398,0.0069
+DLR-0055,Metro Vehicle Group,Independent,MA,Southeast,Preferred,250,2010-01-01,723,0.0451
+DLR-0056,Valley Motors,Park Place,WA,Pacific Northwest,Preferred,250,2011-01-01,1810,0.0044
+DLR-0057,Superior Motor Cars,Sonic Automotive,CT,Midwest,Standard,200,2021-02-01,858,0.0263
+DLR-0058,Alliance Auto Sales,Penske Automotive,OH,Southeast,Preferred,250,2012-07-01,219,0.0558
+DLR-0059,Premier Motors,Independent,MI,Southwest,Probation,100,2005-06-01,673,0.002
+DLR-0060,Elite Motors,Independent,NM,Midwest,Preferred,250,2005-11-01,2205,0.0547
+DLR-0061,Emerald Motors,Independent,VA,Northeast,Preferred,250,2009-05-01,1941,0.0699
+DLR-0062,Metro Auto Sales,Sewell Automotive,IA,Pacific Northwest,Preferred,250,2017-11-01,2238,0.0495
+DLR-0063,Victory Motor Cars,Asbury Automotive,WA,Midwest,Preferred,250,2012-08-01,1715,0.0591
+DLR-0064,Sterling Vehicle Group,Independent,CA,Southeast,Probation,100,2010-04-01,973,0.0597
+DLR-0065,Victory Dealership,Larry H. Miller,NV,Midwest,Preferred,250,2022-05-01,958,0.0538
+DLR-0066,Horizon Auto Group,Ed Morse Automotive,NM,West,Standard,200,2007-06-01,341,0.0346
+DLR-0067,National Car Center,Ed Morse Automotive,CO,Pacific Northwest,Preferred,250,2022-07-01,1187,0.0193
+DLR-0068,Sterling Dealership,AutoNation,IN,Pacific Northwest,Preferred,250,2023-11-01,1100,0.0101
+DLR-0069,Liberty Motor Cars,AutoNation,MS,Southwest,Standard,200,2016-07-01,931,0.0781
+DLR-0070,Summit Car Center,Independent,ME,Northeast,Preferred,250,2021-01-01,1482,0.0607
+DLR-0071,Sterling Car Center,Holman Enterprises,MI,Pacific Northwest,Preferred,250,2020-01-01,354,0.0389
+DLR-0072,Champion Car Center,JM Family,IN,Southeast,Preferred,250,2018-05-01,368,0.0402
+DLR-0073,Eagle Motor Group,Lithia Motors,MT,Midwest,Standard,200,2017-05-01,800,0.0693
+DLR-0074,Golden Car Center,Independent,DE,Pacific Northwest,Preferred,250,2011-06-01,1454,0.0215
+DLR-0075,Champion Motor Group,Independent,WV,Midwest,Preferred,250,2015-04-01,2157,0.0458
+DLR-0076,Landmark Auto Sales,Independent,SC,Southeast,Standard,200,2022-10-01,2358,0.0778
+DLR-0077,Landmark Auto Mall,Holman Enterprises,MS,West,Preferred,250,2022-06-01,304,0.073
+DLR-0078,Prestige Automotive,JM Family,MO,Southeast,Probation,100,2007-11-01,735,0.0428
+DLR-0079,Horizon Car Center,AutoNation,LA,Northeast,Preferred,250,2017-12-01,1635,0.036
+DLR-0080,Eagle Auto Group,Penske Automotive,CO,Midwest,Standard,200,2012-09-01,834,0.0328
+DLR-0081,Crown Motor Group,Independent,PA,West,Probation,100,2023-02-01,476,0.0447
+DLR-0082,Champion Automotive,Holman Enterprises,MS,Midwest,Standard,200,2015-01-01,564,0.0477
+DLR-0083,Pacific Motor Cars,Potamkin Companies,MA,Southeast,Probation,100,2009-11-01,889,0.0442
+DLR-0084,Legacy Automotive,Larry H. Miller,IA,Midwest,Preferred,250,2005-10-01,1585,0.0139
+DLR-0085,Emerald Auto Mall,Holman Enterprises,MD,Northeast,Preferred,250,2015-07-01,1873,0.068
+DLR-0086,Landmark Motor Cars,Independent,OK,Midwest,Standard,200,2020-11-01,1089,0.0105
+DLR-0087,Valley Automotive,Bill Luke Dealerships,CT,Midwest,Preferred,250,2005-07-01,2394,0.0325
+DLR-0088,Golden Motors,Park Place,MI,Southwest,Preferred,250,2015-12-01,2469,0.0513
+DLR-0089,Diamond Auto Group,Potamkin Companies,AL,Pacific Northwest,Standard,200,2010-09-01,410,0.0527
+DLR-0090,Diamond Auto Sales,JM Family,MN,Southwest,Preferred,250,2023-12-01,1521,0.0292
+DLR-0091,Golden Car Center,Sonic Automotive,OR,Southwest,Preferred,250,2007-05-01,2432,0.0237
+DLR-0092,Capital Dealership,Independent,NE,Southwest,Standard,200,2022-09-01,2427,0.0457
+DLR-0093,Valley Auto Sales,Penske Automotive,UT,Southwest,Probation,100,2019-08-01,432,0.0717
+DLR-0094,Crown Auto Sales,Penske Automotive,ID,West,Preferred,250,2022-08-01,1118,0.0075
+DLR-0095,Capital Auto Mall,Independent,MS,Southwest,Standard,200,2016-01-01,497,0.0042
+DLR-0096,Diamond Auto Sales,Potamkin Companies,KY,Southwest,Preferred,250,2020-04-01,1986,0.0704
+DLR-0097,Metro Motor Group,Group 1 Automotive,IA,Pacific Northwest,Preferred,250,2015-12-01,2272,0.0213
+DLR-0098,Liberty Auto Mall,Potamkin Companies,IL,Southwest,Preferred,250,2023-08-01,2464,0.0548
+DLR-0099,Golden Motor Group,Sonic Automotive,MD,Southwest,Probation,100,2010-02-01,602,0.0045
+DLR-0100,Valley Auto Sales,Independent,UT,Midwest,Standard,200,2007-12-01,1311,0.0776
+DLR-0101,Victory Car Center,Independent,TN,West,Standard,200,2009-11-01,2280,0.0088
+DLR-0102,Valley Motor Group,Ed Morse Automotive,NE,Northeast,Preferred,250,2007-04-01,1445,0.0095
+DLR-0103,Crown Auto Sales,Group 1 Automotive,NH,West,Preferred,250,2021-02-01,1810,0.0275
+DLR-0104,Golden Automotive,AutoNation,WV,Midwest,Preferred,250,2008-10-01,790,0.0544
+DLR-0105,Crown Motor Cars,Penske Automotive,WI,Southwest,Preferred,250,2012-09-01,1767,0.0046
+DLR-0106,Legacy Auto Mall,Penske Automotive,RI,West,Preferred,250,2005-04-01,2008,0.0602
+DLR-0107,Royal Motor Cars,Sewell Automotive,ID,Midwest,Standard,200,2017-06-01,1739,0.0232
+DLR-0108,Landmark Auto Mall,Park Place,GA,Southeast,Standard,200,2019-11-01,1402,0.0757
+DLR-0109,Liberty Motors,JM Family,MS,Northeast,Standard,200,2010-11-01,189,0.0238
+DLR-0110,Heritage Motor Cars,Independent,OR,Southeast,Preferred,250,2014-11-01,1970,0.0193
+DLR-0111,Pinnacle Motor Group,Independent,NV,Southwest,Preferred,250,2012-11-01,1774,0.0236
+DLR-0112,Victory Dealership,JM Family,NJ,Pacific Northwest,Preferred,250,2022-11-01,1520,0.0639
+DLR-0113,Metro Auto Sales,Group 1 Automotive,TN,West,Standard,200,2013-02-01,1288,0.0697
+DLR-0114,Heritage Auto Group,Lithia Motors,NM,Midwest,Preferred,250,2015-06-01,534,0.0186
+DLR-0115,Horizon Car Center,Penske Automotive,MT,Southeast,Preferred,250,2021-05-01,917,0.0781
+DLR-0116,Legacy Auto Sales,Holman Enterprises,NY,West,Preferred,250,2013-04-01,2138,0.0695
+DLR-0117,Royal Auto Mall,Group 1 Automotive,VA,Northeast,Standard,200,2011-01-01,1506,0.0196
+DLR-0118,Diamond Auto Sales,JM Family,KY,Southeast,Standard,200,2020-05-01,2236,0.0631
+DLR-0119,Golden Vehicle Group,Independent,NY,Midwest,Preferred,250,2017-09-01,1114,0.0297
+DLR-0120,Metro Motor Cars,JM Family,AL,Southeast,Standard,200,2006-04-01,958,0.0452
+DLR-0121,Alliance Motor Cars,Larry H. Miller,TN,West,Preferred,250,2021-06-01,786,0.0387
+DLR-0122,Diamond Motor Cars,Ed Morse Automotive,ID,Southeast,Standard,200,2021-09-01,1077,0.0533
+DLR-0123,Classic Automotive,Potamkin Companies,MD,Southeast,Preferred,250,2017-05-01,1917,0.0455
+DLR-0124,Victory Auto Group,Larry H. Miller,WI,Pacific Northwest,Preferred,250,2016-03-01,150,0.0454
+DLR-0125,National Car Center,Holman Enterprises,CT,West,Preferred,250,2018-05-01,1675,0.051
+DLR-0126,Landmark Motor Group,Sewell Automotive,MS,Northeast,Preferred,250,2011-10-01,1134,0.063
+DLR-0127,Premier Car Center,Independent,AR,Pacific Northwest,Standard,200,2019-11-01,2355,0.0207
+DLR-0128,Liberty Vehicle Group,Penske Automotive,NH,West,Preferred,250,2014-06-01,140,0.0629
+DLR-0129,Superior Automotive,Independent,CA,Midwest,Probation,100,2023-04-01,2397,0.0689
+DLR-0130,Alliance Auto Group,Independent,UT,Midwest,Standard,200,2023-11-01,1026,0.0438
+DLR-0131,Premier Auto Mall,Asbury Automotive,AL,Southwest,Preferred,250,2012-04-01,312,0.0358
+DLR-0132,Golden Vehicle Group,Larry H. Miller,HI,Southeast,Standard,200,2014-09-01,441,0.0743
+DLR-0133,Crown Automotive,Sonic Automotive,WI,West,Preferred,250,2019-09-01,421,0.0252
+DLR-0134,Valley Dealership,Sonic Automotive,CO,West,Preferred,250,2008-01-01,1731,0.028
+DLR-0135,Alliance Dealership,Larry H. Miller,MN,Midwest,Preferred,250,2018-12-01,57,0.0158
+DLR-0136,Alliance Motor Cars,Independent,OH,Southwest,Preferred,250,2009-12-01,1530,0.0186
+DLR-0137,Champion Automotive,Independent,MT,Southeast,Standard,200,2013-08-01,902,0.0311
+DLR-0138,Classic Car Center,Sewell Automotive,VA,Southwest,Preferred,250,2005-09-01,1261,0.0402
+DLR-0139,Alliance Motor Group,Ed Morse Automotive,NE,Midwest,Probation,100,2022-01-01,2109,0.0654
+DLR-0140,Victory Motor Group,Park Place,CO,West,Standard,200,2017-08-01,928,0.0332
+DLR-0141,Metro Vehicle Group,Hendrick Automotive,NJ,Northeast,Preferred,250,2019-11-01,1209,0.036
+DLR-0142,Eagle Auto Group,Park Place,MD,Northeast,Preferred,250,2011-08-01,2284,0.0013
+DLR-0143,Superior Auto Group,Sonic Automotive,RI,Northeast,Preferred,250,2006-06-01,2045,0.0079
+DLR-0144,Landmark Auto Group,Independent,OK,West,Preferred,250,2012-09-01,1539,0.0152
+DLR-0145,Valley Auto Sales,Independent,AL,West,Preferred,250,2017-09-01,1225,0.0444
+DLR-0146,Emerald Motor Cars,JM Family,PA,Midwest,Standard,200,2017-10-01,676,0.0521
+DLR-0147,Liberty Motors,Independent,MA,Southwest,Probation,100,2021-11-01,215,0.0022
+DLR-0148,Emerald Car Center,Potamkin Companies,NY,Pacific Northwest,Preferred,250,2019-09-01,433,0.0143
+DLR-0149,Pacific Motors,Sonic Automotive,IN,Northeast,Probation,100,2013-01-01,184,0.0785
+DLR-0150,Prestige Dealership,Asbury Automotive,DE,Southwest,Preferred,250,2013-08-01,397,0.0052
+DLR-0151,Alliance Automotive,Independent,TX,West,Preferred,250,2023-12-01,397,0.0588
+DLR-0152,Champion Car Center,Independent,AZ,Southwest,Standard,200,2007-01-01,2038,0.016
+DLR-0153,National Automotive,Independent,NJ,Southeast,Standard,200,2012-10-01,1548,0.0613
+DLR-0154,Pacific Auto Mall,Group 1 Automotive,SC,Southwest,Preferred,250,2018-12-01,1497,0.0554
+DLR-0155,Eagle Motor Group,Asbury Automotive,ID,Southeast,Preferred,250,2008-07-01,1005,0.0416
+DLR-0156,Classic Motors,Independent,NH,Southwest,Standard,200,2021-12-01,533,0.0141
+DLR-0157,Premier Auto Sales,Holman Enterprises,CA,Southeast,Standard,200,2009-06-01,1364,0.0595
+DLR-0158,Landmark Motor Group,Independent,AR,Northeast,Probation,100,2011-09-01,1765,0.0788
+DLR-0159,Prestige Dealership,Asbury Automotive,IA,Southwest,Preferred,250,2012-05-01,1902,0.0438
+DLR-0160,Sterling Motor Group,Park Place,NE,Southwest,Preferred,250,2017-04-01,1761,0.0074
+DLR-0161,Metro Auto Group,Independent,AZ,Midwest,Preferred,250,2007-02-01,1259,0.0735
+DLR-0162,Atlantic Auto Mall,Ed Morse Automotive,HI,Midwest,Preferred,250,2011-02-01,2251,0.0201
+DLR-0163,Heritage Motor Group,Ed Morse Automotive,UT,Southwest,Preferred,250,2018-04-01,774,0.0603
+DLR-0164,Valley Vehicle Group,Independent,OK,Northeast,Preferred,250,2021-08-01,1954,0.0483
+DLR-0165,Summit Motor Cars,AutoNation,AZ,Northeast,Preferred,250,2008-09-01,299,0.0526
+DLR-0166,Superior Auto Mall,Independent,MO,Northeast,Standard,200,2016-02-01,1159,0.0515
+DLR-0167,Atlantic Motor Cars,Group 1 Automotive,OH,Southwest,Probation,100,2009-03-01,1465,0.068
+DLR-0168,Classic Auto Sales,JM Family,ME,Southwest,Standard,200,2014-09-01,173,0.0777
+DLR-0169,Diamond Automotive,Larry H. Miller,NJ,Southeast,Standard,200,2005-10-01,1755,0.0162
+DLR-0170,Premier Auto Group,Potamkin Companies,NY,Northeast,Standard,200,2012-05-01,81,0.0522
+DLR-0171,Sterling Auto Mall,Penske Automotive,UT,Southwest,Standard,200,2012-08-01,1895,0.0597
+DLR-0172,Sterling Vehicle Group,Park Place,UT,Northeast,Preferred,250,2009-03-01,1425,0.0795
+DLR-0173,Sterling Automotive,Independent,OR,Southeast,Standard,200,2017-05-01,1275,0.0739
+DLR-0174,Classic Auto Sales,JM Family,AR,West,Probation,100,2010-07-01,549,0.0541
+DLR-0175,Legacy Dealership,Sonic Automotive,MS,Pacific Northwest,Preferred,250,2016-12-01,637,0.0724
+DLR-0176,Valley Motor Cars,Independent,NM,Southeast,Preferred,250,2023-05-01,1500,0.004
+DLR-0177,Elite Auto Mall,AutoNation,MD,Northeast,Preferred,250,2014-01-01,2238,0.0772
+DLR-0178,Horizon Motor Group,Larry H. Miller,HI,Southwest,Preferred,250,2016-05-01,816,0.0591
+DLR-0179,Eagle Vehicle Group,Asbury Automotive,MI,West,Standard,200,2013-06-01,670,0.0571
+DLR-0180,Atlantic Dealership,Independent,LA,Southwest,Preferred,250,2017-01-01,1723,0.0419
+DLR-0181,Summit Auto Group,Penske Automotive,LA,Northeast,Preferred,250,2009-09-01,405,0.0624
+DLR-0182,Diamond Dealership,Ed Morse Automotive,KY,West,Preferred,250,2022-06-01,370,0.0263
+DLR-0183,Prestige Vehicle Group,Independent,CO,Southwest,Preferred,250,2015-04-01,858,0.0223
+DLR-0184,Crown Vehicle Group,Independent,NE,Northeast,Preferred,250,2017-02-01,1038,0.0403
+DLR-0185,Pinnacle Motor Group,Independent,MA,Northeast,Probation,100,2015-07-01,688,0.0703
+DLR-0186,Royal Car Center,Penske Automotive,TX,Southwest,Preferred,250,2014-02-01,1440,0.0429
+DLR-0187,Flagship Motor Cars,AutoNation,ID,Pacific Northwest,Preferred,250,2008-07-01,2436,0.0639
+DLR-0188,Pacific Automotive,Independent,NJ,Midwest,Standard,200,2013-07-01,1844,0.0764
+DLR-0189,Landmark Auto Group,Ed Morse Automotive,AL,Pacific Northwest,Preferred,250,2019-12-01,261,0.0281
+DLR-0190,Landmark Car Center,Ed Morse Automotive,CT,Southwest,Preferred,250,2022-05-01,1268,0.0656
+DLR-0191,Heritage Motors,Group 1 Automotive,NH,Midwest,Preferred,250,2009-03-01,2128,0.0636
+DLR-0192,Elite Automotive,Independent,AZ,Midwest,Preferred,250,2019-10-01,240,0.0071
+DLR-0193,National Dealership,AutoNation,MD,Pacific Northwest,Probation,100,2008-02-01,1880,0.0456
+DLR-0194,Alliance Auto Sales,Independent,OR,Pacific Northwest,Preferred,250,2009-11-01,1762,0.0501
+DLR-0195,Liberty Motor Cars,Sonic Automotive,PA,Midwest,Preferred,250,2005-04-01,2467,0.0659
+DLR-0196,Elite Auto Group,Penske Automotive,PA,Southeast,Preferred,250,2015-10-01,869,0.04
+DLR-0197,Elite Automotive,Potamkin Companies,AL,Southeast,Preferred,250,2023-10-01,647,0.0435
+DLR-0198,Alliance Dealership,Group 1 Automotive,RI,Southwest,Standard,200,2023-12-01,1256,0.0104
+DLR-0199,Alliance Auto Sales,Bill Luke Dealerships,TX,West,Probation,100,2013-01-01,2001,0.0129
+DLR-0200,Horizon Dealership,Independent,CA,Southeast,Probation,100,2018-12-01,2353,0.0365
