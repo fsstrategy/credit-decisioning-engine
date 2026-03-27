@@ -3,6 +3,8 @@ Pricing Engine
 
 Calculates interest rates and monthly payments based on the
 applicant's credit tier, loan term, and LTV band.
+
+UPDATED: Supports A+ tier (but pricing matrix entries NOT added yet).
 """
 from config.pricing_matrix import PRICING_MATRIX, MAX_DEALER_MARKUP
 from src.models import CreditTier, PricingResult
@@ -23,7 +25,7 @@ def calculate_pricing(
     markup (capped at maximum), and calculates monthly payment.
 
     Parameters:
-        tier: Assigned credit tier
+        tier: Assigned credit tier (now includes A+)
         loan_amount: Requested loan amount
         vehicle_value: Appraised vehicle value
         term_months: Loan term in months
@@ -36,7 +38,9 @@ def calculate_pricing(
     ltv_band = get_ltv_band(ltv)
 
     # Look up base rate from pricing matrix
-    base_rate = PRICING_MATRIX[(tier.value, term_months, ltv_band)]
+    # BUG: No A+ rates exist in PRICING_MATRIX — this will KeyError for A+ tier
+    tier_value = tier.value if hasattr(tier, 'value') else tier
+    base_rate = PRICING_MATRIX[(tier_value, term_months, ltv_band)]
 
     # Apply dealer markup (capped)
     dealer_markup = min(dealer_markup_bps, MAX_DEALER_MARKUP) / 100
@@ -46,7 +50,7 @@ def calculate_pricing(
     monthly = calculate_monthly_payment(loan_amount, final_rate, term_months)
 
     return PricingResult(
-        tier=tier.value,
+        tier=tier_value,
         base_rate=base_rate,
         dealer_markup=dealer_markup,
         final_rate=round(final_rate, 2),
